@@ -1,5 +1,5 @@
 import os,json,html
-BASE="https://USERNAME.github.io/cakra-surya/"  # ganti sebelum publikasi
+BASE="https://syinergydev.github.io/cv-cakra-surya/"  # ganti sebelum publikasi
 # gambar: nama -> (file, keterangan)
 CAP={"servis":"Pengerjaan lilitan motor","stator":"Stator dengan gulungan tembaga","besar":"Inti stator berukuran besar","koil":"Kumparan pada inti stator","rewind":"Proses rewinding stator","genset":"Generator engine set","dc":"Ilustrasi motor DC (bukan proyek)","pompa":"Ilustrasi pompa submersible (bukan proyek)","depan":"Lokasi workshop (Google Street View)"}
 N="index:Beranda tentang:Tentang layanan:Layanan galeri:Galeri kontak:Kontak"
